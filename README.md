@@ -1,1 +1,1 @@
-Built this after seeing Balyasny open an Abu Dhabi office turns out 0% income tax is kind of a big deal. Compare tax rates across 26 countries and see exactly how much you'd save yourself.
+Built this after seeing Balyasny open an Abu Dhabi office turns out 0% income tax is kind of a big deal. Compare tax rates across 26 countries and see exactly how much you'd save yourself. Insert your Claude API key and refresh the dashboard to get the latest personal income tax and capital gains tax of 26 countries around the world.
